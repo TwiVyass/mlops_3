@@ -1,0 +1,6 @@
+# Python virtual environment
+venv/
+Scripts/
+pyvenv.cfg
+__pycache__/
+.idea/
